@@ -1,22 +1,14 @@
 import { Stack } from "expo-router";
 
-const RootLayout = () => {
-  return <Stack 
+export default function RootLayout() {
+  return (
+    <Stack
   screenOptions={{
-    headerStyle: {
-      backgroundColor: '#ADD8E6',
-    },
-    headerTintColor: '#fff',
-    headerTitleStyle: {
-      fontSize: 20,
-      fontWeight: 'bold',
-    },
-    contentStyle: {
-      paddingHorizontal: 10,
-      paddingTop: 10,
-      backgroundColor: '#fff',
-    }
-  }}/>;
+      headerStyle: { backgroundColor: '#ADD8E6',},
+      headerTintColor: '#fff',
+      headerTitleStyle: { fontWeight: 'bold',},
+      contentStyle: {backgroundColor: '#fff',}
+    }}
+  />
+  );
 }
-
-export default RootLayout;
